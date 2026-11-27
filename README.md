@@ -1,4 +1,4 @@
-# PatientsFront
+# PatientsBack
 
 Este proyecto es la realización para la prueba técnica la cual consta de la creación de un formulario para crear un paciente, además de ello mostrarlo dentro de la página en la parte inferior del formulario para así generar una tabla con los pacientes creados
 Teniendo en cuenta esta sección representa para el backend para poder implementarlo por medio de swagger
