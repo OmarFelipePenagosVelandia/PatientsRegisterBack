@@ -1,0 +1,6 @@
+@BackPatients_HostAddress = http://localhost:5246
+
+GET {{BackPatients_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
