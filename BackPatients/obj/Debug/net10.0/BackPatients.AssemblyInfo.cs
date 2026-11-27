@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BackPatients")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8a1882a3ef05305426e5bfb586a212a962d07836")]
 [assembly: System.Reflection.AssemblyProductAttribute("BackPatients")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BackPatients")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

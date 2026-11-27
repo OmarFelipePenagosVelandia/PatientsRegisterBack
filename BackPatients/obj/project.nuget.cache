@@ -1,11 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "+3RB5Zzl/LU=",
+  "dgSpecHash": "LWtIBtYov6A=",
   "success": true,
   "projectFilePath": "C:\\Users\\Omar Penagos\\source\\repos\\BackPatients\\BackPatients\\BackPatients.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Omar Penagos\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.15\\microsoft.aspnetcore.openapi.10.0.15.nupkg.sha512",
-    "C:\\Users\\Omar Penagos\\.nuget\\packages\\microsoft.openapi\\2.13.0\\microsoft.openapi.2.13.0.nupkg.sha512"
+    "C:\\Users\\Omar Penagos\\.nuget\\packages\\microsoft.openapi\\2.13.0\\microsoft.openapi.2.13.0.nupkg.sha512",
+    "C:\\Users\\Omar Penagos\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\6.4.0\\swashbuckle.aspnetcore.swagger.6.4.0.nupkg.sha512",
+    "C:\\Users\\Omar Penagos\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\6.4.0\\swashbuckle.aspnetcore.swaggerui.6.4.0.nupkg.sha512"
   ],
   "logs": []
 }
